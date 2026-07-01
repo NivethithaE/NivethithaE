@@ -2,7 +2,7 @@
 
 # Hi, I'm **Nivethitha** 👋
 
-### **Aspiring QA Automation Engineer | Java Developer | Software Testing Enthusiast**
+### **Aspiring QA Automation Engineer |  Software Testing Enthusiast**
 
 *Passionate about building reliable software through effective testing, automation, and continuous learning.*
 
